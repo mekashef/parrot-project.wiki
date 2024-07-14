@@ -4,17 +4,15 @@
 * Classifying Speakers
 
 ### Infastructure:
-* UI
+* UI/Mobile App
 * Cloud/backend/data storage
-* Mobile App
-
 
 ## Breakdown of research, papers, and supporting/exisiting solutions and frameworks
 ### Speech to text:
 1. https://pytorch.org/hub/snakers4_silero-models_stt/
 
 ### Classifying Speakers
-### UI
+### UI/ Mobile App
 * React native -> pretty no brainer
 ### Cloud/backend/data storage
-### Mobile App 
+* aws services
