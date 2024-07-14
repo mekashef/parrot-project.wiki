@@ -15,5 +15,6 @@
 
 ### Classifying Speakers
 ### UI
+* React native -> pretty no brainer
 ### Cloud/backend/data storage
 ### Mobile App 
