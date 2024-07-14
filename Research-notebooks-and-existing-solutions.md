@@ -12,7 +12,10 @@
 1. https://pytorch.org/hub/snakers4_silero-models_stt/
 
 ### Classifying Speakers
+1. https://towardsdatascience.com/audio-deep-learning-made-simple-sound-classification-step-by-step-cebc936bbe5
+
 ### UI/ Mobile App
 * React native -> pretty no brainer
+
 ### Cloud/backend/data storage
 * aws services
